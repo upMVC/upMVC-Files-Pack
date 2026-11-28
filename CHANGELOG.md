@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## v0.1.0 - Initial Private Storage & Signed Downloads (2026-11-28)
+
 ### Added
 - `BitsHost\UpmvcFiles\StorageDriverInterface` & `LocalStorageDriver` (atomic writes, strict key validation, path-traversal protection).
 - `BitsHost\UpmvcFiles\FilePolicy` (real byte MIME allowlist, size limit, executable extension blocklist).
